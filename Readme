@@ -1,0 +1,19 @@
+pipeline:
+
+field filting
+   │
+   ▼
+load papers in PDFs for past given number of days
+   │
+   ▼
+extract terminology frequency vectors of all papers
+   │
+   ▼
+clustering（K-Means / HDBSCAN / Spectral）
+   │
+   ▼
+sort papers of past 1 day by hyw
+   │
+   ▼
+brief report generation
+
