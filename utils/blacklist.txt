@@ -1,0 +1,10 @@
+# arxiv info
+
+arxiv
+preprint
+
+
+# citation
+et al.
+ibid
+op. cit.
